@@ -1,0 +1,100 @@
+[
+ {
+  "slug": "00-preparando-o-notebook",
+  "plan": "Todos os planos",
+  "title": "Preparando o notebook (ou celular)",
+  "time": "10 min",
+  "intro": "Antes de tudo: deixe o aparelho do balcão pronto para receber e imprimir os pedidos."
+ },
+ {
+  "slug": "01-primeiros-passos",
+  "plan": "Basic",
+  "title": "Primeiros passos: dados da loja e horários",
+  "time": "5 min",
+  "intro": "Logo depois da assinatura, preencha o básico da loja. É o que o cliente vê no cardápio e no totem."
+ },
+ {
+  "slug": "02-montar-o-cardapio",
+  "plan": "Basic",
+  "title": "Montar o cardápio",
+  "time": "15 min",
+  "intro": "Categorias, produtos, fotos e opcionais. O mesmo cardápio aparece no celular do cliente, no totem e no PDV."
+ },
+ {
+  "slug": "03-pagamentos",
+  "plan": "Basic",
+  "title": "Pagamentos: Pix automático, Pix manual e cartão",
+  "time": "10 min",
+  "intro": "Escolha como o cliente paga. Pix e cartão são configurados separados."
+ },
+ {
+  "slug": "04-pedidos-no-dia-a-dia",
+  "plan": "Basic",
+  "title": "Pedidos no dia a dia: gestor, PDV e cozinha",
+  "time": "10 min",
+  "intro": "Tudo que chega (totem, cardápio, mesa, balcão) cai no mesmo Gestor de pedidos."
+ },
+ {
+  "slug": "05-impressao-e-relatorios",
+  "plan": "Basic",
+  "title": "Impressão de comandas e relatórios",
+  "time": "10 min",
+  "intro": "Comanda para a cozinha, via do cliente e relatório do dia no papel."
+ },
+ {
+  "slug": "06-divulgar-qr-code-e-clientes",
+  "plan": "Basic",
+  "title": "Divulgar: QR Code, links e clientes",
+  "time": "5 min",
+  "intro": "Coloque o cardápio no balcão, nas redes e chame os clientes de volta."
+ },
+ {
+  "slug": "07-plano-cobranca-e-suporte",
+  "plan": "Basic",
+  "title": "Plano, cobrança e suporte",
+  "time": "5 min",
+  "intro": "Onde ver a mensalidade, mudar de plano e falar com a gente."
+ },
+ {
+  "slug": "08-whatsapp-automatico",
+  "plan": "Basic Plus",
+  "title": "WhatsApp automático",
+  "time": "5 min",
+  "intro": "O cliente recebe sozinho a mensagem a cada etapa do pedido."
+ },
+ {
+  "slug": "09-qr-code-de-mesa",
+  "plan": "Basic Plus",
+  "title": "QR Code de mesa",
+  "time": "5 min",
+  "intro": "O cliente pede da mesa e o pedido chega com o número dela."
+ },
+ {
+  "slug": "10-totem-no-tablet",
+  "plan": "Autoatendimento",
+  "title": "Totem no tablet com o app KapiFood Totem",
+  "time": "15 min",
+  "intro": "Transforme um tablet Android em totem de autoatendimento: o cliente pede e paga sozinho."
+ },
+ {
+  "slug": "11-recursos-avancados",
+  "plan": "Completo",
+  "title": "Recursos avançados: vários pontos, mais totens e suporte prioritário",
+  "time": "10 min",
+  "intro": "Para quem tem mais movimento ou mais de um ponto de venda."
+ },
+ {
+  "slug": "12-nota-fiscal-nfce",
+  "plan": "Todos os planos",
+  "title": "Nota fiscal (NFC-e) com o seu emissor",
+  "time": "15 min",
+  "intro": "O KapiFood envia cada venda para o emissor de nota fiscal que você contratar. O emissor faz a nota e ela sai impressa com o QR Code. A mensalidade do emissor é paga por você, direto a ele."
+ },
+ {
+  "slug": "13-delivery-e-agendamento",
+  "plan": "Todos os planos",
+  "title": "Delivery com motoboy próprio, retirada e agendamento",
+  "time": "15 min",
+  "intro": "Entregue com o seu motoboy, sem comissão: o cliente pede no cardápio digital, vê a taxa antes de pagar e o entregador recebe o endereço no WhatsApp."
+ }
+]
